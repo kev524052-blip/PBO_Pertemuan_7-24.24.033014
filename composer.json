@@ -1,0 +1,13 @@
+{
+    "name": "pti/perpustakaan",
+    "description": "Proyek PBO Pertemuan 7 - Trait, Namespace, Composer, dan Git",
+    "type": "project",
+    "require": {
+        "php": ">=8.2"
+    },
+    "autoload": {
+        "psr-4": {
+            "App\\": "src/"
+        }
+    }
+}
